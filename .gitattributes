@@ -1,0 +1,6 @@
+# Set all text files to use LF in repo and auto convert on checkout
+* text=auto
+
+# If you want to force certain files always LF or CRLF, you can specify:
+# *.sh text eol=lf
+# *.bat text eol=crlf
